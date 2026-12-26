@@ -7,9 +7,9 @@
 cask "taped" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.0.2"
-  sha256 arm:   "2f779a036e2aac1bc77bf5aa7362cbed9633d74531501536b5ebc31693a5b03f",
-         intel: "86132e21df6a74ed99f542f359add1e4a8e956626436db76613665ae8a2e35db"
+  version "1.1.0"
+  sha256 arm:   "32c6575848bbe9af83bb1770b298dc4227e35d77f74f3d87c961d101824226ec",
+         intel: "6a7aa93a1cbba13bf3c0bbc21d4393ac9229eaeb5b7f58f95615cdc176d08793"
 
   url "https://tapedapp.com/downloads/Taped-#{version}-#{arch}.dmg"
   name "Taped"
